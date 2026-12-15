@@ -35,9 +35,9 @@ jobs:
         arch: [ aarch64, x86_64 ]
         platform: [ unknown-linux-gnu, apple-darwin, pc-windows-msvc ]
         include:
-          - os: ubuntu-24.04
+          - os: ubuntu-26.04
           - platform: apple-darwin
-            os: macos-15
+            os: macos-26
           - platform: pc-windows-msvc
             os: windows-2025
           - crt-static: false
@@ -45,7 +45,7 @@ jobs:
             crt-static: true
           - arch: universal
             platform: apple-darwin
-            os: macos-15
+            os: macos-26
         exclude:
           - arch: aarch64
             platform: unknown-linux-gnu
