@@ -74,7 +74,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-24.04, macos-15, windows-2025 ]
+        os: [ ubuntu-26.04, macos-26, windows-2025 ]
         toolchain: [ 1.88.0 ]
     runs-on: ${{ matrix.os }}
     steps:
@@ -115,7 +115,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ ubuntu-24.04, macos-15, windows-2025 ]
+        os: [ ubuntu-26.04, macos-26, windows-2025 ]
     runs-on: ${{ matrix.os }}
     steps:
       - name: Checkout code
@@ -164,7 +164,7 @@ jobs:
         with:
           toolchain: nightly
           cache: false
-          # There is a warning in aoc_leaderbot_slack_lib that says that coverage_attribute is unused.
+          # There is a warning that says that coverage_attribute is unused.
           # This appears to be false, because commenting it out results in a build failure.
           # We'll set this to 'warn' for now - it might be a bug in recent Nightly builds.
           build-warnings: 'warn'
